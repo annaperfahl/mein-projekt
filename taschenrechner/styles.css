@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+
+.calculator-frame {
+  padding: 1rem;
+  border: 4px solid #ffffff;
+  border-radius: 1.75rem;
+  box-shadow: 0 0 12px rgba(0, 0, 0, .2);
+  background: linear-gradient(to bottom, #bfe3ff 0%, #6ca8ff 100%);
+}
+
+.calculator {
+  width: 320px;
+  padding: 1rem;
+  border-radius: 1.25rem;
+  backdrop-filter: blur(4px);
+}
+
+.display {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.75rem;
+  font-size: 1.5rem;
+  text-align: right;
+  background: #f0f0f0;
+  color: #333;
+  border: none;
+  border-radius: 0.75rem;
+}
+
+.keys {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.5rem;
+}
+
+.key {
+  padding: 0.9rem 0;
+  font-size: 1.25rem;
+  border: 2px solid #ffffff;
+  border-radius: 0.75rem;
+  background: #004080;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.05s, filter 0.2s;
+}
+
+.key:hover {
+  filter: brightness(1.15);
+}
+
+.key:active {
+  transform: scale(0.96);
+}
+
+.key-zero {
+  grid-column: span 2;
+}
+
+.key-equal {
+  grid-row: span 2;
+}
+
+.key-op {
+  background: #003366;
+}
+
+.key-func {
+  background: #002b5c;
+}
+
+.key-equal {
+  background: #0052cc;
+}

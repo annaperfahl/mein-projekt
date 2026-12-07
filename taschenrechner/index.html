@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taschenrechner-Vorlage</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <div class="calculator-frame">
+        <main class="calculator">
+            <!-- Anzeige bzw. Eingabefeld -->
+            <input id="display" class="display" type="text" inputmode="decimal" placeholder="0" autocomplete="off" />
+
+            <!-- Tasten -->
+            <div class="keys">
+                <!-- Erste Zeile -->
+                <button id="btn-clear" data-action="clear" class="key key-func">C</button>
+                <button id="btn-backspace" data-action="backspace" class="key key-func">←</button>
+                <button id="btn-divide" data-value="/" class="key key-op">/</button>
+                <button id="btn-multiply" data-value="*" class="key key-op">*</button>
+
+                <!-- Zweite Zeile -->
+                <button id="btn-7" data-value="7" class="key">7</button>
+                <button id="btn-8" data-value="8" class="key">8</button>
+                <button id="btn-9" data-value="9" class="key">9</button>
+                <button id="btn-minus" data-value="-" class="key key-op">-</button>
+
+                <!-- Dritte Zeile -->
+                <button id="btn-4" data-value="4" class="key">4</button>
+                <button id="btn-5" data-value="5" class="key">5</button>
+                <button id="btn-6" data-value="6" class="key">6</button>
+                <button id="btn-plus" data-value="+" class="key key-op">+</button>
+
+                <!-- Vierte Zeile -->
+                <button id="btn-1" data-value="1" class="key">1</button>
+                <button id="btn-2" data-value="2" class="key">2</button>
+                <button id="btn-3" data-value="3" class="key">3</button>
+                <button id="btn-equals" data-action="equals" class="key key-equal" rowspan="2">=</button>
+
+                <!-- Fünfte Zeile -->
+                <button id="btn-0" data-value="0" class="key key-zero">0</button>
+                <button id="btn-dot" data-value="." class="key">,</button>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
