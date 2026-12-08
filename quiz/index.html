@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Road to the finish – Quiz</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <main class="quiz-container">
+
+        <h1>Road to the finish</h1>
+        <p>Beantworte alle Fragen, um ins Ziel zu gelangen!</p>
+
+        <p id="fortschritt">Fortschritt: 0 von 0</p>
+
+        <div id="spielfeld"></div>
+
+        <section id="frage-container">
+
+            <h2 id="frage">Das Quiz wird vorbereitet.</h2>
+
+            <div id="antworten"></div>
+
+            <p id="feedback" aria-live="polite"></p>
+
+        </section>
+
+        <button id="neustart">Quiz neu starten</button>
+
+        <!-- Quellenangabe der API -->
+
+        <p class="quelle">
+            Fragenquelle:
+            <a href="https://opentdb.com/"
+               target="_blank"
+               rel="noopener noreferrer">
+                Open Trivia Database
+            </a>
+            –
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/"
+               target="_blank"
+               rel="noopener noreferrer">
+                CC BY-SA 4.0
+            </a>
+        </p>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
